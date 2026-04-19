@@ -1,0 +1,6 @@
+equipment_id,category_id,name,description,daily_rate,status
+101,10,Hammer drill,Powerful drill for concrete and masonry,25.99,AVAILABLE
+201,20,Chainsaw,Gas-powered chainsaw for cutting wood,49.99,AVAILABLE
+202,20,Lawn mower,Self-propelled lawn mower with mulching function,19.99,AVAILABLE
+301,30,Small Compressor,5 Gallon Compressor-Portable,14.99,AVAILABLE
+501,50,Brad Nailer,Brad Nailer. Requires 3/4 to 1 1/2 Brad Nails,10.99,AVAILABLE
